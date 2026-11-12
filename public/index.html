@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATHAR · Poterie de Fès</title>
+<meta name="description" content="ATHAR, marque de poterie marocaine née à Fès. Chaque pièce laisse une trace.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="nav"><a href="#top"><img src="img/logo-dark.png" alt="ATHAR" height="34"></a>
+<nav><a href="#collection">Collection</a><a href="#label">Le label</a><a href="#histoire">Notre histoire</a><a href="#contact">Contact</a></nav>
+<button id="cartBtn" class="btn small">Panier (<span id="cartCount">0</span>)</button></header>
+
+<section class="hero" id="top"><div>
+<p class="eyebrow">Born in Fès · Crafted in Morocco</p>
+<h1>Chaque pièce<br>laisse une trace.</h1>
+<p>Poterie de Fès vendue en direct par ses créateurs : sélectionnée, labellisée, livrée soigneusement jusque chez vous.</p>
+<a class="btn" href="#collection">Découvrir la collection</a></div>
+<img src="img/jarre.jpg" alt="Jarre rouge en poterie de Fès"></section>
+
+<section class="band"><div><b>10 ans</b><span>de savoir-faire familial</span></div><div><b>0 %</b><span>de commission d’intermédiaire</span></div><div><b>1 vidéo</b><span>du making-of par pièce</span></div></section>
+
+<section id="collection"><h2>La collection</h2><div id="filters" class="filters"></div><div id="grid" class="grid"></div></section>
+
+<section id="label" class="alt"><h2>Le label ATHAR Certifié</h2>
+<div class="cols"><article><h3>Authenticité</h3><p>Poterie et zellige produits dans nos ateliers à Fès.</p></article>
+<article><h3>Qualité</h3><p>Chaque pièce est référencée, contrôlée et emballée avec soin.</p></article>
+<article><h3>Impact</h3><p>Des artisans rémunérés équitablement, sans effort digital de leur part.</p></article></div></section>
+
+<section id="histoire"><h2>Réinventer la manière dont l’artisanat rencontre le monde</h2>
+<p class="lead">Nous ne voulons pas réinventer l’artisanat : nous voulons que le savoir-faire de Fès voyage, sans intermédiaire, bien après le séjour du visiteur. Livraison au Maroc, en France, en Espagne et aux États-Unis.</p></section>
+
+<section id="contact" class="alt"><h2>Nous écrire</h2>
+<form id="contactForm" class="form"><input name="name" placeholder="Nom" required><input name="email" type="email" placeholder="E-mail" required>
+<textarea name="message" rows="4" placeholder="Votre message" required></textarea><button class="btn">Envoyer</button><p id="contactMsg" class="msg"></p></form></section>
+
+<footer><img src="img/logo-light.png" alt="ATHAR" height="30"><p>ATHAR · Moroccan Craft &amp; Lifestyle · maharef641@gmail.com</p></footer>
+
+<aside id="drawer" class="drawer"><div class="dhead"><h3>Votre panier</h3><button id="closeCart" aria-label="Fermer">×</button></div>
+<div id="cartItems"></div><div id="cartTotal" class="total"></div>
+<form id="checkout" class="form" hidden>
+<input name="name" placeholder="Nom complet" required><input name="email" type="email" placeholder="E-mail" required><input name="phone" placeholder="Téléphone">
+<input name="address" placeholder="Adresse" required><input name="city" placeholder="Ville" required>
+<select name="country"><option value="MA">Maroc (40 MAD)</option><option value="FR">France (250 MAD)</option><option value="ES">Espagne (250 MAD)</option><option value="US">États-Unis (450 MAD)</option></select>
+<button class="btn">Valider la commande</button><p id="orderMsg" class="msg"></p></form>
+<button id="toCheckout" class="btn">Commander</button></aside>
+<script src="app.js"></script></body></html>

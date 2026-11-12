@@ -1,0 +1,65 @@
+[
+  {
+    "id": "assiette-octogonale",
+    "name": "Assiette octogonale",
+    "price": 90,
+    "category": "Art de la table",
+    "image": "assiette.jpg",
+    "stock": 39,
+    "story": "Peinte à la main dans notre atelier familial de Fès."
+  },
+  {
+    "id": "bougeoir-3",
+    "name": "Bougeoir trois branches",
+    "price": 420,
+    "category": "Décoration",
+    "image": "bougeoir.jpg",
+    "stock": 4,
+    "story": "Poterie émaillée turquoise à trois branches, série limitée."
+  },
+  {
+    "id": "Bougeoir-bleu-clair",
+    "name": "Bougeoir Tafsut",
+    "price": 300,
+    "category": "Décoration",
+    "image": "ch.jpg",
+    "stock": 4,
+    "story": "Une silhouette torsadée ajourée, deux petites coupelles pour les bougies et un pied peint de motifs bleus. Chaque bougeoir est modelé puis décoré à la main. Il donne du relief à une table ou à une étagère."
+  },
+  {
+    "id": "tajine-bleu",
+    "name": "Tajine Fassi",
+    "price": 450,
+    "category": "Art de la table",
+    "image": "Tajine1.jpg",
+    "stock": 12,
+    "story": "Bleu cobalt sur fond blanc, motifs en losanges et frises peints au pinceau : le décor classique de la céramique de Fès. Une calligraphie orne le fond du plat. Pour servir à table, et pour garder une trace du voyage."
+  },
+  {
+    "id": "the-rond",
+    "name": "Service à thé, plateau rond",
+    "price": 1500,
+    "category": "Service à thé",
+    "image": "the.jpg",
+    "stock": 8,
+    "story": "Théière, verres et plateau rond, ensemble complet."
+  },
+  {
+    "id": "jarre-rouge",
+    "name": "Jarre rouge",
+    "price": 2500,
+    "category": "Pièces d’exception",
+    "image": "jarre.jpg",
+    "stock": 3,
+    "story": "Grande jarre rouge, pièce de caractère."
+  },
+  {
+    "id": "vase-incruste",
+    "name": "Vase Zitoun",
+    "price": 15000,
+    "category": "Pièces d’exception",
+    "image": "Vase.jpg",
+    "stock": 1,
+    "story": "Émail vert aux reflets de mousse et de forêt, épaulé de plaques ciselées et d’anneaux de cuivre. Chaque ornement est posé à la main, à Fès, sur une jarre unique. Une pièce de caractère, faite pour trôner, certifiée ATHAR."
+  }
+]
