@@ -5,7 +5,7 @@
     "price": 90,
     "category": "Art de la table",
     "image": "assiette.jpg",
-    "stock": 39,
+    "stock": 37,
     "story": "Peinte à la main dans notre atelier familial de Fès."
   },
   {
@@ -14,7 +14,7 @@
     "price": 420,
     "category": "Décoration",
     "image": "bougeoir.jpg",
-    "stock": 4,
+    "stock": 3,
     "story": "Poterie émaillée turquoise à trois branches, série limitée."
   },
   {
@@ -23,7 +23,7 @@
     "price": 300,
     "category": "Décoration",
     "image": "ch.jpg",
-    "stock": 4,
+    "stock": 3,
     "story": "Une silhouette torsadée ajourée, deux petites coupelles pour les bougies et un pied peint de motifs bleus. Chaque bougeoir est modelé puis décoré à la main. Il donne du relief à une table ou à une étagère."
   },
   {

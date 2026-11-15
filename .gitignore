@@ -1,3 +1,5 @@
 node_modules
 data/orders.json
 data/messages.json
+.env
+.DS_Store

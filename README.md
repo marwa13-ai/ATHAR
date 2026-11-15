@@ -5,19 +5,32 @@
 
 ```
 athar/
-├── server.js           ← BACKEND : API, commandes, e-mails
-├── package.json        ← dépendances et commandes de lancement
-├── .env                ← identifiants e-mail (local, jamais sur GitHub)
+├── server.js               ← point d'entrée (lance le serveur)
+├── src/                    ← BACKEND
+│   ├── app.js              ← Express : middlewares, routes, erreurs
+│   ├── config.js           ← variables d'environnement, tarifs de livraison
+│   ├── validate.js         ← validation partagée (e-mail…)
+│   ├── services/
+│   │   ├── store.js        ← lecture / écriture des fichiers JSON
+│   │   └── mailer.js       ← envoi des e-mails (Gmail)
+│   └── routes/
+│       ├── products.js     ← /api/products
+│       ├── orders.js       ← /api/orders (+ e-mails boutique et client)
+│       ├── contact.js      ← /api/contact
+│       └── admin.js        ← /api/admin
+├── test/api.test.js        ← tests de l'API (npm test)
+├── package.json
+├── .env                    ← identifiants e-mail (local, jamais sur GitHub)
 ├── .gitignore
 ├── data/
-│   ├── products.json   ← catalogue (nom, prix, stock, image, histoire)
-│   ├── orders.json     ← commandes reçues (créé automatiquement)
-│   └── messages.json   ← messages de contact (créé automatiquement)
-└── public/             ← FRONTEND
+│   ├── products.json       ← catalogue (nom, prix, stock, image, histoire)
+│   ├── orders.json         ← commandes reçues (créé automatiquement)
+│   └── messages.json       ← messages de contact (créé automatiquement)
+└── public/                 ← FRONTEND
     ├── index.html
     ├── style.css
     ├── app.js
-    └── img/            ← photos et logos
+    └── img/                ← photos et logos
 ```
 
 ## Tester le site en local
@@ -62,7 +75,9 @@ ADMIN_TOKEN=un-code-secret-de-votre-choix
 npm run dev
 ```
 
-Le terminal affiche `E-mail envoyé` après chaque commande ou message de contact.
+Pour chaque commande, deux e-mails partent : une alerte vers `NOTIFY_TO` (la boutique) et une confirmation vers l'adresse saisie par le client. Le terminal affiche `E-mail envoyé à …` pour chacun.
+
+Sans `ADMIN_TOKEN`, la route admin est désactivée.
 
 > Ne jamais publier le fichier `.env` ni le mot de passe d'application.
 
@@ -73,6 +88,12 @@ Le terminal affiche `E-mail envoyé` après chaque commande ou message de contac
 3. Un message « Commande ATH-XXXXXX enregistrée » s'affiche.
 4. Vérifier la commande dans `data/orders.json` (et l'e-mail si configuré).
 5. Envoyer un message depuis le formulaire de contact : il est enregistré dans `data/messages.json`.
+
+Tests automatiques (sur une copie des données, sans envoyer d'e-mail) :
+
+```
+npm test
+```
 
 ## API (backend)
 
