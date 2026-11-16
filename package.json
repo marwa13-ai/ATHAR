@@ -1,1 +1,14 @@
-{"name":"athar","version":"1.0.0","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.19.2","nodemailer":"^10.5.0"}}
+{
+  "name": "athar",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --env-file=.env server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemailer": "^10.5.0"
+  }
+}
