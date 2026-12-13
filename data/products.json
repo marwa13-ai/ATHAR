@@ -5,7 +5,7 @@
     "price": 90,
     "category": "Art de la table",
     "image": "assiette.jpg",
-    "stock": 37,
+    "stock": 36,
     "story": "Peinte à la main dans notre atelier familial de Fès."
   },
   {
@@ -14,7 +14,7 @@
     "price": 420,
     "category": "Décoration",
     "image": "bougeoir.jpg",
-    "stock": 3,
+    "stock": 1,
     "story": "Poterie émaillée turquoise à trois branches, série limitée."
   },
   {
