@@ -23,7 +23,7 @@
     "price": 300,
     "category": "Décoration",
     "image": "ch.jpg",
-    "stock": 3,
+    "stock": 2,
     "story": "Une silhouette torsadée ajourée, deux petites coupelles pour les bougies et un pied peint de motifs bleus. Chaque bougeoir est modelé puis décoré à la main. Il donne du relief à une table ou à une étagère."
   },
   {
@@ -59,7 +59,7 @@
     "price": 15000,
     "category": "Pièces d’exception",
     "image": "Vase.jpg",
-    "stock": 1,
+    "stock": 0,
     "story": "Émail vert aux reflets de mousse et de forêt, épaulé de plaques ciselées et d’anneaux de cuivre. Chaque ornement est posé à la main, à Fès, sur une jarre unique. Une pièce de caractère, faite pour trôner, certifiée ATHAR."
   }
 ]
